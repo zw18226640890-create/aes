@@ -1,0 +1,8 @@
+*.log
+*.vcd
+*.vdb
+work/
+simv*
+csrc/
+stack.info.*
+INCA_libs/
